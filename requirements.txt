@@ -138,7 +138,7 @@ huggingface-hub==1.8.0
     #   faster-whisper
     #   tokenizers
     #   transformers
-idna==3.11
+idna==3.15
     # via
     #   anyio
     #   httpx
