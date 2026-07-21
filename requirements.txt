@@ -271,7 +271,7 @@ packaging==26.0
     #   onnxruntime
     #   scikit-image
     #   transformers
-pillow==12.1.1
+pillow==12.3.0
     # via
     #   chandra-ocr
     #   imagehash
