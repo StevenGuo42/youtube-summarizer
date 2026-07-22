@@ -365,7 +365,7 @@ scipy==1.17.1
     # via
     #   imagehash
     #   scikit-image
-setuptools==81.0.0
+setuptools==83.0.0
     # via
     #   ctranslate2
     #   torch
