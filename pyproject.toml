@@ -21,7 +21,7 @@ dependencies = [
     "python-multipart>=0.0.22",
     "scikit-image>=0.26.0",
     "uvicorn[standard]>=0.42.0",
-    "yt-dlp>=2026.3.17",
+    "yt-dlp>=2026.7.4",
     "yt-dlp-ejs>=0.8.0",
     "litellm>=1.83.0",
 ]
